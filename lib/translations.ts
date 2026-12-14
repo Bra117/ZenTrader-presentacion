@@ -142,9 +142,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
-        { version: "1.4.112", title: "Modo Escudo, diagnóstico de fugas y OCR de TradingView", points: ["Diagnóstico automático en Dart (leak_diagnosis.dart) que detecta días de tilt, ráfagas intentando atrapar retrocesos, pares sangrantes, franjas horarias malas y trades sin estrategia o SL.", "Modo Escudo en el plan de trading (JSONB compatible sin migración): candado de sesión sincronizado con la burbuja flotante vía SharedPreferences, horarios UTC prohibidos, SL/estrategia obligatorios y límites por par.", "Lector OCR local offline en Android/iOS (google_mlkit_text_recognition tras import condicional) que extrae dirección, entrada, TP y SL desde capturas de TradingView; 176 pruebas."] },
+        { version: "1.4.113", title: "Diagnóstico por intervalo, ejemplos reales e informe semanal", points: ["Filtro temporal (7 días, 30 días, 90 días y Todo) y ejemplos concretos de hasta 3 trades por fuga clicables hacia TradeReviewScreen (Pro+).", "Integración del diagnóstico de fugas dentro de WeeklyReviewScreen acotado al rango exacto de cada semana o mes.", "Actualización de la Guía de la app y nuevas definiciones en Glosario (tilt, revenge trading, overtrading, promediar en contra y rollover)."] },
+        { version: "1.4.112", title: "Modo Escudo, diagnóstico de fugas y OCR de TradingView", points: ["Diagnóstico automático en Dart (leak_diagnosis.dart) que detecta días de tilt, ráfagas intentando atrapar retrocesos, pares sangrantes, franjas horarias malas y trades sin estrategia o SL.", "Modo Escudo en el plan de trading (JSONB compatible sin migración): candado de sesión sincronizado con la burbuja flotante vía SharedPreferences, horarios UTC prohibidos, SL/estrategia obligatorios y límites por par.", "Lector OCR local offline en Android/iOS (google_mlkit_text_recognition tras import condicional) que extrae dirección, entrada, TP y SL desde capturas de TradingView."] },
         { version: "1.4.110", title: "Calculadora con cruces, colchón de spread y comisión", points: ["Soporte de cruces (CAD/JPY, EUR/CAD, AUD/JPY…) con conversión automática y tarifa oficial LiteFinance ECN.", "Interruptor de colchón de spread en el SL con perfiles por bróker (spread_profiles.dart) y cálculo ajustado de comisión dentro del % de riesgo.", "Glosario ampliado con Bid/Ask, tipos de orden, pares JPY, spread variable y colchón del stop loss."] },
-        { version: "1.4.108", title: "Revisión trade por trade y TradingView", points: ["Recorrido página a página de los trades cerrados del periodo (capturas, niveles, setup, estructura y nota) y matriz 2 × 2 ejecución × resultado guardada con etiquetas internas !exec_good / !exec_bad.", "Enlace directo a TradingView en la temporalidad de entrada con prefijo de bróker configurable (mapeo OANDA) y fecha/hora listas para Alt + G.", "Explicación de noticias del calendario económico (1.4.109) y resumen en R con desgloses por escenario (1.4.105–1.4.106)."] },
       ],
     },
     pricing: {
@@ -162,7 +162,7 @@ export const translations = {
           icon: "📈",
           name: "Pro",
           featured: false,
-          features: ["Todo lo del plan Free", "Hasta 5 cuentas de trading", "Analíticas avanzadas y Coach IA completo", "Estrategias ilimitadas con estadísticas", "50 notas y destaca las importantes con ★", "Calculadora de lote ilimitada con burbuja flotante y widget", "Importación ilimitada, revisión mensual y avisos antes de noticias fuertes", "Análisis por sesión (Asia, Londres, Nueva York) y en R", "Logros hasta nivel Plata"],
+          features: ["Todo lo del plan Free", "Hasta 5 cuentas de trading", "Analíticas avanzadas y Coach IA completo", "Diagnóstico de fugas por intervalo (7d/30d/90d) con ejemplos reales", "Estrategias ilimitadas con estadísticas", "50 notas y destaca las importantes con ★", "Calculadora de lote ilimitada con burbuja flotante y widget", "Importación ilimitada, revisión mensual y avisos antes de noticias fuertes", "Análisis por sesión (Asia, Londres, Nueva York) y en R", "Logros hasta nivel Plata"],
         },
         {
           icon: "🏅",
@@ -325,9 +325,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
-        { version: "1.4.112", title: "Shield Mode, leak diagnosis & TradingView OCR", points: ["Automatic Dart diagnosis (leak_diagnosis.dart) spotting tilt days, rapid reversal-catching bursts, bleeding pairs, bad UTC windows, and trades missing a strategy or SL.", "Shield Mode in the trading plan (backward-compatible JSONB with no SQL migration): session lock synced to the floating bubble via SharedPreferences, blocked UTC windows, mandatory SL/strategy, and per-pair caps.", "Free offline OCR reader on Android/iOS (google_mlkit_text_recognition behind a conditional import) extracting direction, entry, TP, and SL from TradingView screenshots; 176 unit tests."] },
+        { version: "1.4.113", title: "Interval leak diagnosis, real trade examples & weekly report", points: ["Time-window filter (7 days, 30 days, 90 days, All) and up to 3 clickable example trades per leak opening TradeReviewScreen (Pro+).", "Per-period leak diagnosis embedded in WeeklyReviewScreen scoped to each week or month.", "Updated in-app Guide and new Glossary entries (tilt, revenge trading, overtrading, averaging down, and rollover)."] },
+        { version: "1.4.112", title: "Shield Mode, leak diagnosis & TradingView OCR", points: ["Automatic Dart diagnosis (leak_diagnosis.dart) spotting tilt days, rapid reversal-catching bursts, bleeding pairs, bad UTC windows, and trades missing a strategy or SL.", "Shield Mode in the trading plan (backward-compatible JSONB with no SQL migration): session lock synced to the floating bubble via SharedPreferences, blocked UTC windows, mandatory SL/strategy, and per-pair caps.", "Free offline OCR reader on Android/iOS (google_mlkit_text_recognition behind a conditional import) extracting direction, entry, TP, and SL from TradingView screenshots."] },
         { version: "1.4.110", title: "Cross pairs, spread buffer & commission in risk", points: ["Cross-pair support (CAD/JPY, EUR/CAD, AUD/JPY…) with automatic conversion and official LiteFinance ECN fee template.", "Spread-buffer switch on SL with broker profiles (spread_profiles.dart) plus optional commission-in-risk lot sizing.", "Expanded glossary covering Bid/Ask, order types, JPY pairs, variable spread, and SL buffer."] },
-        { version: "1.4.108", title: "Trade-by-trade review & TradingView link", points: ["Page-by-page closed-trade review (screenshots, levels, setup, structure, and notes) plus a 2 × 2 execution × outcome matrix saved via internal !exec_good / !exec_bad tags.", "Direct TradingView link on the entry timeframe with configurable broker prefix (OANDA mapping) and copyable date/time for Alt + G.", "Economic calendar release explanations (1.4.109) and R-multiple summaries by scenario (1.4.105–1.4.106)."] },
       ],
     },
     pricing: {
@@ -345,7 +345,7 @@ export const translations = {
           icon: "📈",
           name: "Pro",
           featured: false,
-          features: ["Everything in Free", "Up to 5 trading accounts", "Advanced analytics and full AI Coach", "Unlimited strategies with stats", "50 notes and star the important ones ★", "Unlimited lot calculator with floating bubble and widget", "Unlimited import, monthly review and alerts before high-impact news", "Analysis by session (Asia, London, New York) and in R", "Achievements up to Silver level"],
+          features: ["Everything in Free", "Up to 5 trading accounts", "Advanced analytics and full AI Coach", "Leak diagnosis by interval (7d/30d/90d) with real example trades", "Unlimited strategies with stats", "50 notes and star the important ones ★", "Unlimited lot calculator with floating bubble and widget", "Unlimited import, monthly review and alerts before high-impact news", "Analysis by session (Asia, London, New York) and in R", "Achievements up to Silver level"],
         },
         {
           icon: "🏅",
