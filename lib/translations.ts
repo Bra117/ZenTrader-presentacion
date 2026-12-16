@@ -142,9 +142,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.115", title: "Selector de estrategias adaptable al tema en Coach del Setup", points: ["Los ChoiceChips del selector de estrategias en SetupCoachCard ahora usan zenTone(context, theme.colorScheme.primary), cardTheme y dividerColor para adaptarse al tema claro, oscuro o personalizado."] },
         { version: "1.4.114", title: "100 Logros de Perfil (Usuario) globales", points: ["25 logros globales de usuario con 4 categorías máximo (Bronce, Plata, Oro y Diamante) = 100 medallas nuevas en profile_achievement_ladders.dart.", "Agregan progreso entre todas tus cuentas activas (fondeadas, verificadas, días hábiles, Modo Escudo, capturas, revisiones y profit factor global).", "Selector Perfil (100) / Por Cuenta (100) unificado en AchievementsScreen."] },
         { version: "1.4.113", title: "Diagnóstico por intervalo, ejemplos reales e informe semanal", points: ["Filtro temporal (7 días, 30 días, 90 días y Todo) y ejemplos concretos de hasta 3 trades por fuga clicables hacia TradeReviewScreen (Pro+).", "Integración del diagnóstico de fugas dentro de WeeklyReviewScreen acotado al rango exacto de cada semana o mes.", "Actualización de la Guía de la app y nuevas definiciones en Glosario (tilt, revenge trading, overtrading, promediar en contra y rollover)."] },
-        { version: "1.4.112", title: "Modo Escudo, diagnóstico de fugas y OCR de TradingView", points: ["Diagnóstico automático en Dart (leak_diagnosis.dart) que detecta días de tilt, ráfagas intentando atrapar retrocesos, pares sangrantes, franjas horarias malas y trades sin estrategia o SL.", "Modo Escudo en el plan de trading (JSONB compatible sin migración): candado de sesión sincronizado con la burbuja flotante vía SharedPreferences, horarios UTC prohibidos, SL/estrategia obligatorios y límites por par.", "Lector OCR local offline en Android/iOS (google_mlkit_text_recognition tras import condicional) que extrae dirección, entrada, TP y SL desde capturas de TradingView."] },
       ],
     },
     pricing: {
@@ -325,9 +325,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.115", title: "Theme-aware strategy selector in Setup Coach", points: ["Strategy ChoiceChips in SetupCoachCard now use zenTone(context, theme.colorScheme.primary), cardTheme, and dividerColor to adapt to light, dark, and custom themes."] },
         { version: "1.4.114", title: "100 Global Profile (User) Achievements", points: ["25 global user achievements with up to 4 tiers (Bronze, Silver, Gold, Diamond) = 100 new medals in profile_achievement_ladders.dart.", "Aggregates progress across all active accounts (funded/verified accounts, weekday streaks, Shield Mode, screenshots, reviews, and global profit factor).", "Unified Profile (100) / Per Account (100) switcher in AchievementsScreen."] },
         { version: "1.4.113", title: "Interval leak diagnosis, real trade examples & weekly report", points: ["Time-window filter (7 days, 30 days, 90 days, All) and up to 3 clickable example trades per leak opening TradeReviewScreen (Pro+).", "Per-period leak diagnosis embedded in WeeklyReviewScreen scoped to each week or month.", "Updated in-app Guide and new Glossary entries (tilt, revenge trading, overtrading, averaging down, and rollover)."] },
-        { version: "1.4.112", title: "Shield Mode, leak diagnosis & TradingView OCR", points: ["Automatic Dart diagnosis (leak_diagnosis.dart) spotting tilt days, rapid reversal-catching bursts, bleeding pairs, bad UTC windows, and trades missing a strategy or SL.", "Shield Mode in the trading plan (backward-compatible JSONB with no SQL migration): session lock synced to the floating bubble via SharedPreferences, blocked UTC windows, mandatory SL/strategy, and per-pair caps.", "Free offline OCR reader on Android/iOS (google_mlkit_text_recognition behind a conditional import) extracting direction, entry, TP, and SL from TradingView screenshots."] },
       ],
     },
     pricing: {
