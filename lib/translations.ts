@@ -77,6 +77,16 @@ export const translations = {
           desc: "Lote exacto según capital, % de riesgo y distancia al Stop Loss. En Android, burbuja flotante encima de MT4/MT5 o TradingView y widget de inicio (Kotlin + overlay).",
         },
         {
+          icon: "🪙",
+          title: "Escáner Cripto USDT (ZenCripto)",
+          desc: "Filtro cuantitativo 0–100% conectado a Binance + CoinGecko (proxy cacheado en Node.js) que evalúa liquidez, acumulación lateral Wyckoff 30D, anomalías de volumen (>=3x), salud de suministro y niveles de soporte, resistencia y SL, con auto-descarte en 0% tras pumps >=50% en 48h. Incluido en Elite y Unlimited.",
+        },
+        {
+          icon: "📱",
+          title: "Widgets Interactivos Android",
+          desc: "3 widgets nativos multi-slide en Kotlin (ViewFlipper) sincronizados desde Flutter con accesos directos: ZenTrader (Lote + Escudo), ZenCripto (score y niveles USDT) y ZenPulse (ZenScore, cuenta activa y medallas de perfil).",
+        },
+        {
           icon: "📤",
           title: "Exportación",
           desc: "Exporta tu diario a CSV y genera reportes en PDF listos para compartir.",
@@ -258,6 +268,16 @@ export const translations = {
           icon: "🧮",
           title: "Lot Size Calculator",
           desc: "Exact lot size from capital, risk % and Stop Loss distance. On Android, a floating bubble over MT4/MT5 or TradingView and a home screen widget (Kotlin + overlay).",
+        },
+        {
+          icon: "🪙",
+          title: "USDT Crypto Screener (ZenCripto)",
+          desc: "0–100% quantitative screener backed by Binance + CoinGecko (cached Node.js proxy) evaluating liquidity, 30D Wyckoff range, >=3x volume anomalies, supply health, and support/resistance/SL levels, with 0% auto-discard after >=50% 48h pumps. Included in Elite and Unlimited.",
+        },
+        {
+          icon: "📱",
+          title: "Interactive Android Widgets",
+          desc: "3 native multi-slide Kotlin widgets (ViewFlipper) synced from Flutter with interactive deep links: ZenTrader (Lot + Shield), ZenCripto (USDT score & levels), and ZenPulse (ZenScore, active account & profile medals).",
         },
         {
           icon: "📤",
