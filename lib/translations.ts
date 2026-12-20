@@ -142,9 +142,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.118", title: "Escáner Cripto USDT (Binance + CoinGecko)", points: ["Nueva herramienta en Flutter (CryptoScreenerScreen) conectada al proxy cacheado /api/market-data/crypto-screener/:symbol en Node.js para evitar CORS y límites de CoinGecko.", "Motor cuantitativo graduado 0–100% (estructura Wyckoff 30D, anomalía de volumen >=3x, salud de suministro y rendimiento 30D) con auto-descarte en 0% tras pump >=50% en 48h y niveles calculados."] },
         { version: "1.4.117", title: "Auto-scroll y aviso de validación en formularios y modales", points: ["Helper compartido zenValidateForm en zen_ui.dart usando validateGranularly(), Scrollable.ensureVisible y zenSnackBar en todos los formularios y modales de la app (incluyendo AddTradeScreen)."] },
         { version: "1.4.116", title: "Simulador What-If, comparativa semanal y atajos pre-trade", points: ["Simulador What-If en LeakDiagnosisCard (fl_chart) que compara tu curva real vs seguir tu plan y calcula cuánto habrías ahorrado (Pro+).", "Comparativa periodo vs anterior en WeeklyReviewScreen (delta de fugas y mejora en $) y Checklist pre-trade con nota A–D en LotCalculatorScreen.", "Atajos de estrategia, checklist y riesgo % persistidos en QuickTradeScreen."] },
-        { version: "1.4.115", title: "Selector de estrategias adaptable al tema en Coach del Setup", points: ["Los ChoiceChips del selector de estrategias en SetupCoachCard ahora usan zenTone(context, theme.colorScheme.primary), cardTheme y dividerColor para adaptarse al tema claro, oscuro o personalizado."] },
       ],
     },
     pricing: {
@@ -325,9 +325,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.118", title: "USDT Crypto Screener (Binance + CoinGecko)", points: ["New Flutter tool (CryptoScreenerScreen) backed by cached /api/market-data/crypto-screener/:symbol proxy in Node.js to avoid CORS and CoinGecko rate limits.", "Graduated 0–100% quantitative scorer (30D Wyckoff range, >=3x volume anomaly, supply health, and 30D return) with 0% auto-discard on >=50% 48h pumps and calculated reference levels."] },
         { version: "1.4.117", title: "Auto-scroll & snackbar validation across all forms and modals", points: ["Shared zenValidateForm helper in zen_ui.dart using validateGranularly(), Scrollable.ensureVisible, and zenSnackBar across all forms and modals (including AddTradeScreen)."] },
         { version: "1.4.116", title: "What-If simulator, weekly leak delta & pre-trade shortcuts", points: ["What-If simulator in LeakDiagnosisCard (fl_chart) comparing your actual equity curve vs following your plan (Pro+).", "Period-over-period leak delta in WeeklyReviewScreen and live A–D pre-trade checklist in LotCalculatorScreen.", "One-tap strategy, checklist, and risk % presets persisted in QuickTradeScreen."] },
-        { version: "1.4.115", title: "Theme-aware strategy selector in Setup Coach", points: ["Strategy ChoiceChips in SetupCoachCard now use zenTone(context, theme.colorScheme.primary), cardTheme, and dividerColor to adapt to light, dark, and custom themes."] },
       ],
     },
     pricing: {
