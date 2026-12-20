@@ -142,9 +142,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.120", title: "Escáner Cripto USDT integrado en Elite y Unlimited", points: ["El módulo Escáner Cripto y el widget ZenCripto ahora requieren membresía Elite o Unlimited (hasCryptoScreener en Flutter y requireElite con hasEliteAccess en /api/market-data/crypto-screener/:symbol)."] },
         { version: "1.4.119", title: "3 Widgets Premium e Interactivos en Android (Lote, Escáner Cripto y ZenPulse)", points: ["Widgets nativos multi-slide con ViewFlipper y estilo glass/neon: LotCalculatorWidgetProvider (lote, riesgo, Escudo Zen), CryptoScreenerWidgetProvider (score 0–100% y niveles USDT) y TraderPulseWidgetProvider (ZenScore, cuenta activa y medallas de perfil).", "Sincronización automática desde Flutter (HomeWidgetsService) con deep-links interactivos hacia Calculadora, Escáner, Analíticas y Quick Log."] },
         { version: "1.4.118", title: "Escáner Cripto USDT (Binance + CoinGecko)", points: ["Nueva herramienta en Flutter (CryptoScreenerScreen) conectada al proxy cacheado /api/market-data/crypto-screener/:symbol en Node.js para evitar CORS y límites de CoinGecko.", "Motor cuantitativo graduado 0–100% (estructura Wyckoff 30D, anomalía de volumen >=3x, salud de suministro y rendimiento 30D) con auto-descarte en 0% tras pump >=50% en 48h y niveles calculados."] },
-        { version: "1.4.117", title: "Auto-scroll y aviso de validación en formularios y modales", points: ["Helper compartido zenValidateForm en zen_ui.dart usando validateGranularly(), Scrollable.ensureVisible y zenSnackBar en todos los formularios y modales de la app (incluyendo AddTradeScreen)."] },
       ],
     },
     pricing: {
@@ -168,7 +168,7 @@ export const translations = {
           icon: "🏅",
           name: "Elite",
           featured: true,
-          features: ["Todo lo de Pro", "Hasta 15 cuentas de trading", "Notas ilimitadas", "Seguimiento emocional por trade", "Los 100 logros: Oro, Platino y Diamante", "Plan de trading personalizado (cuenta en tu ZenScore)", "Exportar reportes a PDF", "Publica tus cuentas demo y de backtesting"],
+          features: ["Todo lo de Pro", "Hasta 15 cuentas de trading", "Notas ilimitadas", "Seguimiento emocional por trade", "Los 100 logros: Oro, Platino y Diamante", "Plan de trading personalizado (cuenta en tu ZenScore)", "Exportar reportes a PDF", "Publica tus cuentas demo y de backtesting", "Escáner Cripto USDT y widget ZenCripto"],
         },
         {
           icon: "♾️",
@@ -325,9 +325,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.120", title: "USDT Crypto Screener Gated to Elite & Unlimited", points: ["Crypto Screener and the ZenCripto home widget now require an Elite or Unlimited membership (hasCryptoScreener in Flutter and requireElite via hasEliteAccess on /api/market-data/crypto-screener/:symbol)."] },
         { version: "1.4.119", title: "3 Premium Interactive Android Home Widgets (Lot, Crypto Screener & ZenPulse)", points: ["Native multi-slide ViewFlipper widgets with glass/neon styling: LotCalculatorWidgetProvider (lot, risk, Zen Shield), CryptoScreenerWidgetProvider (0–100% score & USDT levels), and TraderPulseWidgetProvider (ZenScore, active account & profile medals).", "Automatic Flutter sync (HomeWidgetsService) with interactive deep links to Lot Calculator, Screener, Analytics, and Quick Log."] },
         { version: "1.4.118", title: "USDT Crypto Screener (Binance + CoinGecko)", points: ["New Flutter tool (CryptoScreenerScreen) backed by cached /api/market-data/crypto-screener/:symbol proxy in Node.js to avoid CORS and CoinGecko rate limits.", "Graduated 0–100% quantitative scorer (30D Wyckoff range, >=3x volume anomaly, supply health, and 30D return) with 0% auto-discard on >=50% 48h pumps and calculated reference levels."] },
-        { version: "1.4.117", title: "Auto-scroll & snackbar validation across all forms and modals", points: ["Shared zenValidateForm helper in zen_ui.dart using validateGranularly(), Scrollable.ensureVisible, and zenSnackBar across all forms and modals (including AddTradeScreen)."] },
       ],
     },
     pricing: {
@@ -351,7 +351,7 @@ export const translations = {
           icon: "🏅",
           name: "Elite",
           featured: true,
-          features: ["Everything in Pro", "Up to 15 trading accounts", "Unlimited notes", "Emotion tracking per trade", "All 100 achievements: Gold, Platinum and Diamond", "Custom trading plan (counts toward your ZenScore)", "Export reports to PDF", "Publish your demo and backtesting accounts"],
+          features: ["Everything in Pro", "Up to 15 trading accounts", "Unlimited notes", "Emotion tracking per trade", "All 100 achievements: Gold, Platinum and Diamond", "Custom trading plan (counts toward your ZenScore)", "Export reports to PDF", "Publish your demo and backtesting accounts", "USDT Crypto Screener & ZenCripto widget"],
         },
         {
           icon: "♾️",
