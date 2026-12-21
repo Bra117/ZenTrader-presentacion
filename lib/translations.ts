@@ -152,9 +152,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.124", title: "Holding Pack: Watchlist, Simulador DCA + ATH y Widget ZenCripto rotativo", points: ["Barra rápida «⭐ En seguimiento», simulador DCA (50% actual + 50% soporte) con escenarios 25%/50%/100% de ATH, y botón ↻ en CryptoScreenerWidgetProvider conectado a Watchlist y Auto-Radar."] },
         { version: "1.4.123", title: "Ficha del proyecto, narrativa y ATH en Escáner Cripto", points: ["Nuevo resumen de qué es cada moneda, categorías/sector (IA, RWA, L1, DePIN…), web oficial y máximo histórico (ATH) con % desde el pico usando CoinGecko cacheado 60 min."] },
         { version: "1.4.122", title: "Botón «Buscar actualización» con indicador (!) en Preferencias y Acerca de", points: ["Nuevo AppUpdateService con ValueNotifier global para mantener visible la insignia (!) cuando existe una nueva versión aunque se haya cerrado el aviso inicial, más comprobación manual que abre el diálogo de descarga."] },
-        { version: "1.4.121", title: "Auto-Radar de Oportunidades Cripto (Binance + CoinGecko)", points: ["Nuevo endpoint cacheado /api/market-data/crypto-radar (15 min) que evalúa en lote los pares USDT mid-cap más líquidos de Binance y devuelve el Top 12 rankeado directo en CryptoScreenerScreen."] },
       ],
     },
     pricing: {
@@ -345,9 +345,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.124", title: "Holding Pack: Watchlist, DCA + ATH Simulator & Rotating ZenCripto Widget", points: ["Quick «⭐ Watching» bar, DCA simulator (50% current + 50% support) with 25%/50%/100% ATH scenarios, and native ↻ rotate button on CryptoScreenerWidgetProvider synced with Watchlist & Auto-Radar."] },
         { version: "1.4.123", title: "Project profile, narrative tags & ATH in Crypto Screener", points: ["Displays what each coin does, its sector/narrative categories (AI, RWA, L1, DePIN…), official website, and All-Time High (ATH) distance & date via 60-min cached CoinGecko metadata."] },
         { version: "1.4.122", title: "\"Check for updates\" button with (!) badge in Preferences & About", points: ["New AppUpdateService with a global ValueNotifier keeping a (!) badge visible whenever a newer version is available (even after dismissing the startup modal), plus manual update checking."] },
-        { version: "1.4.121", title: "Crypto Auto-Radar Opportunities (Binance + CoinGecko)", points: ["New cached /api/market-data/crypto-radar endpoint (15 min) that batch-evaluates liquid mid-cap USDT pairs on Binance and displays the Top 12 ranked prospects directly inside CryptoScreenerScreen."] },
       ],
     },
     pricing: {
