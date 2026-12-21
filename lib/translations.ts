@@ -152,9 +152,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.131", title: "Aviso automático de Zona de Monitoreo / Seed de Binance (Elite+)", points: ["El Escáner Cripto detecta automáticamente etiquetas Monitoring (riesgo de delisting) y Seed desde Binance y muestra una alerta visible antes de invertir."] },
         { version: "1.4.130", title: "Holding Pack v2: Comparador A vs B, Alertas en Soporte y Tesis en Libreta (Elite+)", points: ["Comparador Cara a Cara (CryptoCompareScreen), alertas de compra en soporte 30D con notificación local (CryptoAlertsService) y guardado de tesis en Libreta bajo la categoría Cripto."] },
         { version: "1.4.127", title: "Simulador interactivo de Precio Objetivo en Conversor Cripto (Elite+)", points: ["Slider y campo editable en CryptoHoldingConverterCard con atajos 2x/5x/10x/20x/ATH para proyectar valor final, ganancia neta (+$ / %) y Market Cap necesario en tiempo real."] },
-        { version: "1.4.125", title: "Conversor Cripto Holding en Paso 3 y en Herramientas (Elite+)", points: ["Widget compartido CryptoHoldingConverterCard integrado en Paso 3 (Niveles de referencia) de CryptoScreenerScreen y como nueva pantalla dedicada CryptoConverterScreen en Herramientas bajo Elite/Unlimited."] },
       ],
     },
     pricing: {
@@ -345,9 +345,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.131", title: "Automatic Binance Monitoring / Seed Zone Alert (Elite+)", points: ["Crypto Screener automatically detects Binance Monitoring (delisting risk) and Seed tags and displays a warning banner before buying."] },
         { version: "1.4.130", title: "Holding Pack v2: A vs B Comparator, Support Alerts & Notebook Thesis (Elite+)", points: ["Head-to-Head comparator (CryptoCompareScreen), 30D support buy alerts with local notifications (CryptoAlertsService), and saving theses to Notebook under the Crypto category."] },
         { version: "1.4.127", title: "Interactive Target Price Simulator in Crypto Converter (Elite+)", points: ["Live Slider and editable target price in CryptoHoldingConverterCard with 2x/5x/10x/20x/ATH shortcuts calculating final value, net profit (+$ / %), and required Market Cap."] },
-        { version: "1.4.125", title: "Crypto Holding Converter in Step 3 & Tools (Elite+)", points: ["Shared CryptoHoldingConverterCard embedded directly inside Step 3 (Reference Levels) of CryptoScreenerScreen and launched as a dedicated CryptoConverterScreen under Tools for Elite/Unlimited."] },
       ],
     },
     pricing: {
