@@ -152,9 +152,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.133", title: "Semáforo Pre-Compra y Resumen semanal de Watchlist (Elite+)", points: ["Checklist automático de 4 puntos (Monitoring/Seed, FDV/MCap, tendencia BTC y sobrecompra) con veredicto 🟢/🟡/🔴 y resumen semanal de tus monedas ⭐ cerca de soporte."] },
         { version: "1.4.132", title: "Auto-Radar con filtro Monitoring Zone y Watchlist/Alertas en la nube (Elite+)", points: ["Filtro automático «Ocultar Monitoring Zone» + insignias Monitoring/Seed en el Radar y respaldo en la nube de tu Watchlist ⭐ y Alertas Cripto."] },
         { version: "1.4.131", title: "Aviso automático de Zona de Monitoreo / Seed de Binance (Elite+)", points: ["El Escáner Cripto detecta automáticamente etiquetas Monitoring (riesgo de delisting) y Seed desde Binance y muestra una alerta visible antes de invertir."] },
-        { version: "1.4.130", title: "Holding Pack v2: Comparador A vs B, Alertas en Soporte y Tesis en Libreta (Elite+)", points: ["Comparador Cara a Cara (CryptoCompareScreen), alertas de compra en soporte 30D con notificación local (CryptoAlertsService) y guardado de tesis en Libreta bajo la categoría Cripto."] },
       ],
     },
     pricing: {
@@ -345,9 +345,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.133", title: "Pre-Buy Traffic Light & Weekly Watchlist Summary (Elite+)", points: ["4-point automatic checklist (Monitoring/Seed, FDV/MCap, BTC trend, and overextension) with 🟢/🟡/🔴 verdict plus weekly notifications for ⭐ coins near support."] },
         { version: "1.4.132", title: "Auto-Radar Monitoring Zone Filter & Cloud Watchlist/Alerts (Elite+)", points: ["Automatic «Hide Monitoring Zone» toggle + Monitoring/Seed badges in Radar, plus cloud sync for your ⭐ Watchlist and Crypto Alerts."] },
         { version: "1.4.131", title: "Automatic Binance Monitoring / Seed Zone Alert (Elite+)", points: ["Crypto Screener automatically detects Binance Monitoring (delisting risk) and Seed tags and displays a warning banner before buying."] },
-        { version: "1.4.130", title: "Holding Pack v2: A vs B Comparator, Support Alerts & Notebook Thesis (Elite+)", points: ["Head-to-Head comparator (CryptoCompareScreen), 30D support buy alerts with local notifications (CryptoAlertsService), and saving theses to Notebook under the Crypto category."] },
       ],
     },
     pricing: {
