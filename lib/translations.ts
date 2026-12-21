@@ -152,9 +152,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.122", title: "Botón «Buscar actualización» con indicador (!) en Preferencias y Acerca de", points: ["Nuevo AppUpdateService con ValueNotifier global para mantener visible la insignia (!) cuando existe una nueva versión aunque se haya cerrado el aviso inicial, más comprobación manual que abre el diálogo de descarga."] },
         { version: "1.4.121", title: "Auto-Radar de Oportunidades Cripto (Binance + CoinGecko)", points: ["Nuevo endpoint cacheado /api/market-data/crypto-radar (15 min) que evalúa en lote los pares USDT mid-cap más líquidos de Binance y devuelve el Top 12 rankeado directo en CryptoScreenerScreen."] },
         { version: "1.4.120", title: "Escáner Cripto USDT integrado en Elite y Unlimited", points: ["El módulo Escáner Cripto y el widget ZenCripto ahora requieren membresía Elite o Unlimited (hasCryptoScreener en Flutter y requireElite con hasEliteAccess en /api/market-data/crypto-screener/:symbol)."] },
-        { version: "1.4.119", title: "3 Widgets Premium e Interactivos en Android (Lote, Escáner Cripto y ZenPulse)", points: ["Widgets nativos multi-slide con ViewFlipper y estilo glass/neon: LotCalculatorWidgetProvider (lote, riesgo, Escudo Zen), CryptoScreenerWidgetProvider (score 0–100% y niveles USDT) y TraderPulseWidgetProvider (ZenScore, cuenta activa y medallas de perfil).", "Sincronización automática desde Flutter (HomeWidgetsService) con deep-links interactivos hacia Calculadora, Escáner, Analíticas y Quick Log."] },
       ],
     },
     pricing: {
@@ -345,9 +345,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.122", title: "\"Check for updates\" button with (!) badge in Preferences & About", points: ["New AppUpdateService with a global ValueNotifier keeping a (!) badge visible whenever a newer version is available (even after dismissing the startup modal), plus manual update checking."] },
         { version: "1.4.121", title: "Crypto Auto-Radar Opportunities (Binance + CoinGecko)", points: ["New cached /api/market-data/crypto-radar endpoint (15 min) that batch-evaluates liquid mid-cap USDT pairs on Binance and displays the Top 12 ranked prospects directly inside CryptoScreenerScreen."] },
         { version: "1.4.120", title: "USDT Crypto Screener Gated to Elite & Unlimited", points: ["Crypto Screener and the ZenCripto home widget now require an Elite or Unlimited membership (hasCryptoScreener in Flutter and requireElite via hasEliteAccess on /api/market-data/crypto-screener/:symbol)."] },
-        { version: "1.4.119", title: "3 Premium Interactive Android Home Widgets (Lot, Crypto Screener & ZenPulse)", points: ["Native multi-slide ViewFlipper widgets with glass/neon styling: LotCalculatorWidgetProvider (lot, risk, Zen Shield), CryptoScreenerWidgetProvider (0–100% score & USDT levels), and TraderPulseWidgetProvider (ZenScore, active account & profile medals).", "Automatic Flutter sync (HomeWidgetsService) with interactive deep links to Lot Calculator, Screener, Analytics, and Quick Log."] },
       ],
     },
     pricing: {
