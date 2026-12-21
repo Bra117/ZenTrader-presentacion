@@ -152,9 +152,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.135", title: "Bandeja de Alertas (🔔) y Rutina Pre-Sesión de 30s (Pro+)", points: ["Historial interno de alertas recientes desde la campana del Inicio y rutina rápida Pre-Sesión (Modo Escudo, noticias de alto impacto, BTC 24h y checklist mental) incluida desde Pro."] },
         { version: "1.4.134", title: "Compartir análisis desde el Escáner Cripto (Elite+)", points: ["Botón «Compartir análisis» para enviar o copiar al instante el resumen completo de cualquier moneda (Score, Semáforo 4/4, Soporte 30D, FDV/MCap, ATH y alerta Monitoring)."] },
         { version: "1.4.133", title: "Semáforo Pre-Compra y Resumen semanal de Watchlist (Elite+)", points: ["Checklist automático de 4 puntos (Monitoring/Seed, FDV/MCap, tendencia BTC y sobrecompra) con veredicto 🟢/🟡/🔴 y resumen semanal de tus monedas ⭐ cerca de soporte."] },
-        { version: "1.4.132", title: "Auto-Radar con filtro Monitoring Zone y Watchlist/Alertas en la nube (Elite+)", points: ["Filtro automático «Ocultar Monitoring Zone» + insignias Monitoring/Seed en el Radar y respaldo en la nube de tu Watchlist ⭐ y Alertas Cripto."] },
       ],
     },
     pricing: {
@@ -345,9 +345,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.135", title: "In-App Alerts Inbox (🔔) & 30s Pre-Session Routine (Pro+)", points: ["Local alerts history accessible from the Dashboard bell plus a 30s Pre-Session routine (Shield Mode, high-impact news, BTC 24h pulse, and mental checklist) for Pro+."] },
         { version: "1.4.134", title: "Share Crypto Screener Analysis (Elite+)", points: ["One-tap «Share analysis» button to send or copy a coin's full summary (Score, 4/4 Traffic Light, 30D Support, FDV/MCap, ATH, and Monitoring warning)."] },
         { version: "1.4.133", title: "Pre-Buy Traffic Light & Weekly Watchlist Summary (Elite+)", points: ["4-point automatic checklist (Monitoring/Seed, FDV/MCap, BTC trend, and overextension) with 🟢/🟡/🔴 verdict plus weekly notifications for ⭐ coins near support."] },
-        { version: "1.4.132", title: "Auto-Radar Monitoring Zone Filter & Cloud Watchlist/Alerts (Elite+)", points: ["Automatic «Hide Monitoring Zone» toggle + Monitoring/Seed badges in Radar, plus cloud sync for your ⭐ Watchlist and Crypto Alerts."] },
       ],
     },
     pricing: {
