@@ -152,9 +152,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.127", title: "Simulador interactivo de Precio Objetivo en Conversor Cripto (Elite+)", points: ["Slider y campo editable en CryptoHoldingConverterCard con atajos 2x/5x/10x/20x/ATH para proyectar valor final, ganancia neta (+$ / %) y Market Cap necesario en tiempo real."] },
         { version: "1.4.125", title: "Conversor Cripto Holding en Paso 3 y en Herramientas (Elite+)", points: ["Widget compartido CryptoHoldingConverterCard integrado en Paso 3 (Niveles de referencia) de CryptoScreenerScreen y como nueva pantalla dedicada CryptoConverterScreen en Herramientas bajo Elite/Unlimited."] },
         { version: "1.4.124", title: "Holding Pack: Watchlist, Simulador DCA + ATH y Widget ZenCripto rotativo", points: ["Barra rápida «⭐ En seguimiento», simulador DCA (50% actual + 50% soporte) con escenarios 25%/50%/100% de ATH, y botón ↻ en CryptoScreenerWidgetProvider conectado a Watchlist y Auto-Radar."] },
-        { version: "1.4.123", title: "Ficha del proyecto, narrativa y ATH en Escáner Cripto", points: ["Nuevo resumen de qué es cada moneda, categorías/sector (IA, RWA, L1, DePIN…), web oficial y máximo histórico (ATH) con % desde el pico usando CoinGecko cacheado 60 min."] },
       ],
     },
     pricing: {
@@ -345,9 +345,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.127", title: "Interactive Target Price Simulator in Crypto Converter (Elite+)", points: ["Live Slider and editable target price in CryptoHoldingConverterCard with 2x/5x/10x/20x/ATH shortcuts calculating final value, net profit (+$ / %), and required Market Cap."] },
         { version: "1.4.125", title: "Crypto Holding Converter in Step 3 & Tools (Elite+)", points: ["Shared CryptoHoldingConverterCard embedded directly inside Step 3 (Reference Levels) of CryptoScreenerScreen and launched as a dedicated CryptoConverterScreen under Tools for Elite/Unlimited."] },
         { version: "1.4.124", title: "Holding Pack: Watchlist, DCA + ATH Simulator & Rotating ZenCripto Widget", points: ["Quick «⭐ Watching» bar, DCA simulator (50% current + 50% support) with 25%/50%/100% ATH scenarios, and native ↻ rotate button on CryptoScreenerWidgetProvider synced with Watchlist & Auto-Radar."] },
-        { version: "1.4.123", title: "Project profile, narrative tags & ATH in Crypto Screener", points: ["Displays what each coin does, its sector/narrative categories (AI, RWA, L1, DePIN…), official website, and All-Time High (ATH) distance & date via 60-min cached CoinGecko metadata."] },
       ],
     },
     pricing: {
