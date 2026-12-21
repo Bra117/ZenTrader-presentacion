@@ -152,9 +152,9 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.137", title: "Onboarding de 60s, EA MT5 propio y Creadores / Academia B2B", points: ["Asistente inicial de 3 pasos (cuenta, primer trade OCR/CSV/exprés y diagnóstico Coach IA), código EA ZenTraderSync.mq5 listo para copiar y sección de Creadores & Plan Academia B2B."] },
         { version: "1.4.136", title: "Nueva etiqueta «Mal análisis» en «¿Qué falló?»", points: ["Permite marcar errores de lectura/análisis al registrar o revisar un trade y medir cuánto cuestan en tus métricas de disciplina."] },
         { version: "1.4.135", title: "Bandeja de Alertas (🔔) y Rutina Pre-Sesión de 30s (Pro+)", points: ["Historial interno de alertas recientes desde la campana del Inicio y rutina rápida Pre-Sesión (Modo Escudo, noticias de alto impacto, BTC 24h y checklist mental) incluida desde Pro."] },
-        { version: "1.4.134", title: "Compartir análisis desde el Escáner Cripto (Elite+)", points: ["Botón «Compartir análisis» para enviar o copiar al instante el resumen completo de cualquier moneda (Score, Semáforo 4/4, Soporte 30D, FDV/MCap, ATH y alerta Monitoring)."] },
       ],
     },
     pricing: {
@@ -345,9 +345,9 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.137", title: "60s Onboarding, Built-in MT5 EA & Creators / B2B Academy", points: ["3-step new-user wizard (account, first OCR/CSV/express trade & Coach diagnosis), copy-ready ZenTraderSync.mq5 EA code, and Creators & B2B Academy Plan section."] },
         { version: "1.4.136", title: "New «Bad analysis» tag in «What went wrong?»", points: ["Track analysis mistakes when logging or reviewing trades to measure their exact cost in your discipline analytics."] },
         { version: "1.4.135", title: "In-App Alerts Inbox (🔔) & 30s Pre-Session Routine (Pro+)", points: ["Local alerts history accessible from the Dashboard bell plus a 30s Pre-Session routine (Shield Mode, high-impact news, BTC 24h pulse, and mental checklist) for Pro+."] },
-        { version: "1.4.134", title: "Share Crypto Screener Analysis (Elite+)", points: ["One-tap «Share analysis» button to send or copy a coin's full summary (Score, 4/4 Traffic Light, 30D Support, FDV/MCap, ATH, and Monitoring warning)."] },
       ],
     },
     pricing: {
