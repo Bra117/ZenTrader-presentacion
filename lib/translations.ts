@@ -152,6 +152,7 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.141", title: "Chips y selectores adaptados a cada tema", points: ["Todos los FilterChip, ChoiceChip y SegmentedButton (Monitoring Zone, Onboarding 60s y resto de la app) ahora siguen el color del tema activo."] },
         { version: "1.4.140", title: "Auto-Radar en 3 modos, guía verificada y pestañas", points: ["Selector Conservador ($5M+), Oportunidades ($1M+) y Micro-caps ($300K+) con hasta 120 pares escaneados, Top 30, guía paso a paso y ficha organizada en 4 pestañas."] },
         { version: "1.4.139", title: "Mis Facturas por membresía y PDF local", points: ["Historial de comprobantes con estilo propio por plan (Unlimited en dorado), soporte de add-ons, vencimiento infinito (∞) y descarga de PDF generada en tu dispositivo sin cargar el servidor."] },
         { version: "1.4.138", title: "Carrito con Add-ons (Auto-Sync Cloud e IA)", points: ["Checkout modular estilo cuenta de fondeo para combinar tu plan con Auto-Sync Cloud MT4/MT5 (+$12/mes por cuenta) y Pregúntale a tu Diario IA (+$5/mes) en una sola factura."] },
@@ -348,6 +349,7 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.141", title: "Theme-aware chips & selectors", points: ["All FilterChip, ChoiceChip, and SegmentedButton controls (Monitoring Zone, 60s Onboarding, and app-wide) now follow the active theme accent."] },
         { version: "1.4.140", title: "3-mode Auto-Radar, verified guide & tabbed view", points: ["Conservative ($5M+), Opportunities ($1M+), and Micro-caps ($300K+) modes scanning up to 120 pairs with Top 30 results, step-by-step confirmation guide, and 4-tab coin view."] },
         { version: "1.4.139", title: "Tier-styled Invoices & Local PDF", points: ["Invoice history styled per membership tier (golden Unlimited), add-ons breakdown, infinity expiration (∞) for lifetime plans, and client-side PDF export with zero server load."] },
         { version: "1.4.138", title: "Modular Cart with Add-ons (Cloud Auto-Sync & AI)", points: ["Prop-firm-style modular checkout to combine your plan with Auto-Sync Cloud MT4/MT5 (+$12/mo per account) and Ask your Journal AI (+$5/mo) in one invoice."] },
