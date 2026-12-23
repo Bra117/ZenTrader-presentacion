@@ -152,6 +152,7 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.148", title: "Balance auditado en el banner principal", points: ["En modo Auditadas, el balance y el % desde el inicio ahora reflejan solo las operaciones limpias, mostrando el Balance real debajo como referencia."] },
         { version: "1.4.147", title: "Etiquetas de auditoría sin guiones bajos y bilingües", points: ["Las etiquetas de exclusión ahora se ven limpias (SIN SL, COBERTURA 1M, RIESGO FUERA RANGO) y se traducen automáticamente entre español e inglés."] },
         { version: "1.4.146", title: "Guía visual Estructura y zonas (1H/4H → 15m → 3m)", points: ["Nueva sección en Estrategia con diagrama interactivo (zoom), Regla de Oro y pautas para evitar zonas gigantes y apilamiento."] },
         { version: "1.4.145", title: "Totales por día guiados por Auditadas", points: ["En modo Auditadas, el encabezado de cada día excluye los trades marcados (cantidad y total neto). Al cambiar a Reales, vuelve a mostrar el total completo."] },
@@ -355,6 +356,7 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.148", title: "Audited balance in the main banner", points: ["In Audited mode, balance and % since start now reflect only clean trades, showing Real balance underneath for transparency."] },
         { version: "1.4.147", title: "Clean, localized audit tags", points: ["Audit badges no longer show underscores and automatically switch between Spanish and English labels."] },
         { version: "1.4.146", title: "Structure & zones visual guide (1H/4H → 15m → 3m)", points: ["New Strategy guide featuring the zoomable methodology diagram, Golden Rule, and tips to avoid oversized zones and stacking."] },
         { version: "1.4.145", title: "Daily totals synced to Audited mode", points: ["In Audited mode, each day's header excludes flagged trades from the trade count and daily net total. Switch to Real to see full totals."] },
