@@ -152,6 +152,7 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.144", title: "Resumen principal guiado por Auditadas", points: ["Tasa de acierto, semanal, mensual, V/P/BE/Abiertas, total de trades y ZenScore ahora se calculan por defecto con las operaciones auditadas, con píldora rápida para alternar a Reales sin ocultar el balance real."] },
         { version: "1.4.143", title: "Auditoría global, trades translúcidos y PDF con nombre", points: ["El selector Auditadas (por defecto) / Reales ahora controla métricas, opacidad y etiquetas en cada trade irregular y el PDF exportado (ZenTrader_Auditado_<Cuenta>_<Fecha>.pdf), con traducción ES/EN."] },
         { version: "1.4.142", title: "Auditoría de ejecución (Reales vs. Auditadas) y alias NQ", points: ["Nueva tarjeta de auditoría por cuenta (SIN_SL, APILAMIENTO, COBERTURA_1M, RIESGO_FUERA_RANGO) manteniendo siempre visible el balance real, más soporte completo de alias NQ/US100/USTEC/NDX."] },
         { version: "1.4.141", title: "Chips y selectores adaptados a cada tema", points: ["Todos los FilterChip, ChoiceChip y SegmentedButton (Monitoring Zone, Onboarding 60s y resto de la app) ahora siguen el color del tema activo."] },
@@ -351,6 +352,7 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.144", title: "Summary banner synced to Audited mode", points: ["Win rate, weekly/monthly return, W/L/BE/Open, total trades, and ZenScore now default to audited trades with a quick badge to switch to Real while keeping real balance intact."] },
         { version: "1.4.143", title: "Global audit mode, dimmed rows & named PDFs", points: ["The Audited (default) / Real toggle now syncs metrics, dimmed irregular trade rows & tags, and PDF export (ZenTrader_Audited_<Account>_<Date>.pdf), with full ES/EN translation."] },
         { version: "1.4.142", title: "Execution Audit (Real vs. Audited) & NQ aliases", points: ["New per-account audit card (SIN_SL, APILAMIENTO, COBERTURA_1M, RIESGO_FUERA_RANGO) keeping real balance intact, plus full NQ/US100/USTEC/NDX index alias support."] },
         { version: "1.4.141", title: "Theme-aware chips & selectors", points: ["All FilterChip, ChoiceChip, and SegmentedButton controls (Monitoring Zone, 60s Onboarding, and app-wide) now follow the active theme accent."] },
