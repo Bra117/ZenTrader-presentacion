@@ -152,6 +152,7 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.143", title: "Auditoría global, trades translúcidos y PDF con nombre", points: ["El selector Auditadas (por defecto) / Reales ahora controla métricas, opacidad y etiquetas en cada trade irregular y el PDF exportado (ZenTrader_Auditado_<Cuenta>_<Fecha>.pdf), con traducción ES/EN."] },
         { version: "1.4.142", title: "Auditoría de ejecución (Reales vs. Auditadas) y alias NQ", points: ["Nueva tarjeta de auditoría por cuenta (SIN_SL, APILAMIENTO, COBERTURA_1M, RIESGO_FUERA_RANGO) manteniendo siempre visible el balance real, más soporte completo de alias NQ/US100/USTEC/NDX."] },
         { version: "1.4.141", title: "Chips y selectores adaptados a cada tema", points: ["Todos los FilterChip, ChoiceChip y SegmentedButton (Monitoring Zone, Onboarding 60s y resto de la app) ahora siguen el color del tema activo."] },
         { version: "1.4.140", title: "Auto-Radar en 3 modos, guía verificada y pestañas", points: ["Selector Conservador ($5M+), Oportunidades ($1M+) y Micro-caps ($300K+) con hasta 120 pares escaneados, Top 30, guía paso a paso y ficha organizada en 4 pestañas."] },
@@ -350,6 +351,7 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.143", title: "Global audit mode, dimmed rows & named PDFs", points: ["The Audited (default) / Real toggle now syncs metrics, dimmed irregular trade rows & tags, and PDF export (ZenTrader_Audited_<Account>_<Date>.pdf), with full ES/EN translation."] },
         { version: "1.4.142", title: "Execution Audit (Real vs. Audited) & NQ aliases", points: ["New per-account audit card (SIN_SL, APILAMIENTO, COBERTURA_1M, RIESGO_FUERA_RANGO) keeping real balance intact, plus full NQ/US100/USTEC/NDX index alias support."] },
         { version: "1.4.141", title: "Theme-aware chips & selectors", points: ["All FilterChip, ChoiceChip, and SegmentedButton controls (Monitoring Zone, 60s Onboarding, and app-wide) now follow the active theme accent."] },
         { version: "1.4.140", title: "3-mode Auto-Radar, verified guide & tabbed view", points: ["Conservative ($5M+), Opportunities ($1M+), and Micro-caps ($300K+) modes scanning up to 120 pairs with Top 30 results, step-by-step confirmation guide, and 4-tab coin view."] },
