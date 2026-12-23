@@ -152,6 +152,7 @@ export const translations = {
       title: "Novedades",
       sub: "Las 3 últimas versiones y cómo se construyeron.",
       items: [
+        { version: "1.4.147", title: "Etiquetas de auditoría sin guiones bajos y bilingües", points: ["Las etiquetas de exclusión ahora se ven limpias (SIN SL, COBERTURA 1M, RIESGO FUERA RANGO) y se traducen automáticamente entre español e inglés."] },
         { version: "1.4.146", title: "Guía visual Estructura y zonas (1H/4H → 15m → 3m)", points: ["Nueva sección en Estrategia con diagrama interactivo (zoom), Regla de Oro y pautas para evitar zonas gigantes y apilamiento."] },
         { version: "1.4.145", title: "Totales por día guiados por Auditadas", points: ["En modo Auditadas, el encabezado de cada día excluye los trades marcados (cantidad y total neto). Al cambiar a Reales, vuelve a mostrar el total completo."] },
         { version: "1.4.144", title: "Resumen principal guiado por Auditadas", points: ["Tasa de acierto, semanal, mensual, V/P/BE/Abiertas, total de trades y ZenScore ahora se calculan por defecto con las operaciones auditadas, con píldora rápida para alternar a Reales sin ocultar el balance real."] },
@@ -354,6 +355,7 @@ export const translations = {
       title: "What's new",
       sub: "The last 3 releases and how they were built.",
       items: [
+        { version: "1.4.147", title: "Clean, localized audit tags", points: ["Audit badges no longer show underscores and automatically switch between Spanish and English labels."] },
         { version: "1.4.146", title: "Structure & zones visual guide (1H/4H → 15m → 3m)", points: ["New Strategy guide featuring the zoomable methodology diagram, Golden Rule, and tips to avoid oversized zones and stacking."] },
         { version: "1.4.145", title: "Daily totals synced to Audited mode", points: ["In Audited mode, each day's header excludes flagged trades from the trade count and daily net total. Switch to Real to see full totals."] },
         { version: "1.4.144", title: "Summary banner synced to Audited mode", points: ["Win rate, weekly/monthly return, W/L/BE/Open, total trades, and ZenScore now default to audited trades with a quick badge to switch to Real while keeping real balance intact."] },
